@@ -34,7 +34,7 @@ For other printers: 0.2 mm layers, 3 walls, 25% infill, no supports.
 | 9 | Buzzer + |
 | 8 | Buzzer − |
 
-It starts with a limit that is safe for a USB port. Only choose a stronger supply in the app if you really use one, connect its 5 V and ground straight to the strip, and leave the USB cable unplugged while you use it.
+It starts with a limit that is safe for a USB port. Only choose a stronger supply in the app if you really use one. Connect its 5 V and ground straight to the strip, and leave the USB cable unplugged while you use it.
 
 ## 3. Put the code on it (before you close the case)
 
