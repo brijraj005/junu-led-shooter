@@ -2,6 +2,8 @@
 
 Make your own LED game, by **Junu** ([junu.store](https://junu.store)). Coloured blocks march down an LED strip toward you, and you fire the matching colour from your phone. It is also a lamp with animations and music looks. No internet, no account.
 
+**[Open the build book (PDF)](LED-Shooter-build-book.pdf)**: 12 pages with pictures of every step, from printing the case to making your own version of the game. The short version is below.
+
 ## Parts
 
 - ESP32-C3 Super Mini, without header pins
@@ -32,7 +34,7 @@ For other printers: 0.2 mm layers, 3 walls, 25% infill, no supports.
 | 9 | Buzzer + |
 | 8 | Buzzer − |
 
-It starts with a limit that is safe for a USB port. Only choose a stronger supply in the app if you really use one, and then run its 5 V straight to the strip.
+It starts with a limit that is safe for a USB port. Only choose a stronger supply in the app if you really use one, connect its 5 V and ground straight to the strip, and leave the USB cable unplugged while you use it.
 
 ## 3. Put the code on it (before you close the case)
 
@@ -58,6 +60,6 @@ Press the buzzer into its ring with the pins facing you, lay the strip in the sl
 
 ## For personal use
 
-Copyright 2026 Junu ([junu.store](https://junu.store)) and contributors. Build it, change it and learn from it for yourself, for free. Don't sell the code, the print files, or lights made with them. If you pass it on, keep the credit to junu.store. The full terms: [PolyForm Noncommercial License 1.0.0](LICENSE) and [NOTICE](NOTICE).
+Copyright 2026 Junu ([junu.store](https://junu.store)) and contributors. Build it, change it and learn from it for yourself, for free. Don't sell the code, the print files, the build book, or lights made with them. If you pass it on, keep the credit to junu.store. The full terms: [PolyForm Noncommercial License 1.0.0](LICENSE) and [NOTICE](NOTICE).
 
 Built one? Tag [@junu.store](https://www.instagram.com/junu.store/), we'd love to see it.
