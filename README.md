@@ -24,6 +24,8 @@ Everything is in [print](print/). With a Bambu Lab A1, open the `.3mf`: it has b
 
 For other printers: 0.2 mm layers, 3 walls, 25% infill, no supports.
 
+**Want to change the case?** The CAD files are in [step](step/). STEP files open in FreeCAD, Fusion, SolidWorks and most other CAD programs. `full assembly with parts.step` also shows the board, buzzer, strip and screws in their places.
+
 ## 2. Connect the wires
 
 | ESP32-C3 pin | Goes to |
@@ -60,6 +62,6 @@ Press the buzzer into its ring with the pins facing you, lay the strip in the sl
 
 ## For personal use
 
-Copyright 2026 Junu ([junu.store](https://junu.store)) and contributors. Build it, change it and learn from it for yourself, for free. Don't sell the code, the print files, the build book, or lights made with them. If you pass it on, keep the credit to junu.store. The full terms: [PolyForm Noncommercial License 1.0.0](LICENSE) and [NOTICE](NOTICE).
+Copyright 2026 Junu ([junu.store](https://junu.store)) and contributors. Build it, change it and learn from it for yourself, for free. Don't sell the code, the case files (print and STEP), the build book, or lights made with them. If you pass it on, keep the credit to junu.store. The full terms: [PolyForm Noncommercial License 1.0.0](LICENSE) and [NOTICE](NOTICE).
 
 Built one? Tag [@junu.store](https://www.instagram.com/junu.store/), we'd love to see it.
